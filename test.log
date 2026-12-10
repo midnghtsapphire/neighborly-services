@@ -1,0 +1,13 @@
+
+> neighborly-services@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.0 /workspace/pr-verify/ns-22
+
+
+ Test Files  3 passed (3)
+      Tests  17 passed (17)
+   Start at  08:34:28
+   Duration  715ms (transform 66%, tests 22%, import 9%, worker 3%)
+

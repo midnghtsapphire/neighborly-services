@@ -1,0 +1,37 @@
+
+> neighborly-services@0.1.0 lint
+> eslint .
+
+
+/workspace/pr-verify/ns-22/src/components/MyServices.tsx
+   60:21  warning  Unexpected any. Specify a different type                                                                          @typescript-eslint/no-explicit-any
+   73:6   warning  React Hook useEffect has a missing dependency: 'fetchServices'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+   90:21  warning  Unexpected any. Specify a different type                                                                          @typescript-eslint/no-explicit-any
+  122:21  warning  Unexpected any. Specify a different type                                                                          @typescript-eslint/no-explicit-any
+
+/workspace/pr-verify/ns-22/src/contexts/AuthContext.tsx
+  16:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/workspace/pr-verify/ns-22/src/hooks/useMessaging.ts
+  155:6  warning  React Hook useEffect has a missing dependency: 'fetchConversations'. Either include it or remove the dependency array                           react-hooks/exhaustive-deps
+  291:6  warning  React Hook useEffect has missing dependencies: 'fetchMessages' and 'fetchOtherParticipant'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+/workspace/pr-verify/ns-22/src/pages/AddService.tsx
+  113:21  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/workspace/pr-verify/ns-22/src/pages/EditService.tsx
+  103:23  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  167:21  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/workspace/pr-verify/ns-22/src/pages/PostJob.tsx
+  112:21  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/workspace/pr-verify/ns-22/src/pages/Profile.tsx
+   82:23  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  137:21  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/workspace/pr-verify/ns-22/src/pages/Services.tsx
+  96:52  warning  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+✖ 14 problems (0 errors, 14 warnings)
+
