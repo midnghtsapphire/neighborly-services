@@ -26,6 +26,9 @@ export default tseslint.config(
       "@typescript-eslint/no-empty-object-type": "warn",
       "@typescript-eslint/no-require-imports": "warn",
       "react-hooks/exhaustive-deps": "warn",
+      // eslint-plugin-react-hooks 7 (needed for ESLint 10) adds React Compiler rules to
+      // "recommended". Keep the previous lint strictness: report them as warnings for now.
+      "react-hooks/set-state-in-effect": "warn",
     },
   },
 );
